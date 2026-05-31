@@ -30,8 +30,8 @@ We utilize the **BloodMNIST** dataset, comprising 17,092 RGB microscopic images 
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/blood-cell-classification.git
-   cd blood-cell-classification
+   git clone https://github.com/Aleksander-Romanha/deep-learning-blood-cell-classification.git
+   cd deep-learning-blood-cell-classification
    ```
 
 2. Activate your virtual environment and install the requirements:
@@ -41,5 +41,5 @@ We utilize the **BloodMNIST** dataset, comprising 17,092 RGB microscopic images 
 
 3. Open the Jupyter Notebook:
    ```bash
-   jupyter notebook efc3_neural_networks.ipynb
+   jupyter notebook neural_networks.ipynb
    ```
